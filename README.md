@@ -20,7 +20,7 @@ CNAME                   dominio
 ## Tareas de siempre
 
 **Subir una minuta nueva**
-1. Copiá `minutas/_plantilla.md` con el nombre `AAAA-MM-DD-tema.md` (por ejemplo `2026-11-23-mapa-proceso.md`).
+1. Copiá `minutas/_plantilla.md` con el nombre `AAAA-MM-DD-tema.md`.
 2. Completá los datos del encabezado y las tablas. El estado es `Pendiente` o `Hecho`.
 3. Si querés, subí el PDF con el mismo nombre (`2026-11-23-mapa-proceso.pdf`): aparece un botón "Ver PDF".
 4. Commit a `main`. En un minuto está publicado.
