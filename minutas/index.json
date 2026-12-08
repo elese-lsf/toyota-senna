@@ -1,5 +1,227 @@
 [
   {
+    "id": "minuta-2026-12-03-relevamiento-newcon",
+    "fecha": "2026-12-03",
+    "fechaTxt": "03/12/2026",
+    "titulo": "Relevamiento de Newcon y reglas de negocio",
+    "origen": "Reunión del 03/12",
+    "proxima": "Miércoles 09/12 · 17:30",
+    "proxima_tema": "Sesión dedicada a cupones",
+    "resumen": "Se revisó el estado de los pendientes de la sesión anterior y se relevó cómo se obtienen los datos de Newcon. La fuente principal es el listado de órdenes, que trae la cartera completa, la situación de cobro, las cuotas en mora y los datos de contacto, lo que reemplaza la consulta cliente por cliente. El reporte de Salesforce llegará todos los días por mail a una casilla que solo recibe reportes. Se acordaron reglas de negocio para los clientes con débito automático y se avanzó en cómo se emiten los cupones, que se detallan en la sesión del 09/12.",
+    "items": [
+      {
+        "parte": "Cierre",
+        "txt": "Armar con Luis el reporte programado de Salesforce",
+        "resp": "The eLabs",
+        "conclusion": "Reporte armado el 01/12; falta programar su envío diario",
+        "estado": "hecho"
+      },
+      {
+        "parte": "Cierre",
+        "txt": "Pasar la dirección de Newcon y el recorrido para extraer los datos de contacto",
+        "resp": "Luis",
+        "conclusion": "Recorrido completo realizado en la reunión",
+        "estado": "hecho"
+      },
+      {
+        "parte": "Cierre",
+        "txt": "Excel del sistema anterior con datos de contacto",
+        "resp": "Luis",
+        "conclusion": "Ya no es necesario: el listado de órdenes de Newcon trae teléfono y mail",
+        "estado": "hecho"
+      },
+      {
+        "parte": "eLabs",
+        "txt": "Conducir la sesión de cupones",
+        "resp": "The eLabs",
+        "cuando": "Miércoles 09/12, 17:30",
+        "estado": "pendiente"
+      },
+      {
+        "parte": "eLabs",
+        "txt": "Definir el formato y el costo del cupón por WhatsApp",
+        "resp": "The eLabs",
+        "cuando": "Sesión de cupones",
+        "estado": "pendiente"
+      },
+      {
+        "parte": "eLabs",
+        "txt": "Recalcular el porcentaje de débito automático con la cartera activa",
+        "resp": "The eLabs",
+        "cuando": "Con la primera bajada",
+        "estado": "pendiente"
+      },
+      {
+        "parte": "eLabs",
+        "txt": "Armar el reporte de clientes en estudio jurídico",
+        "resp": "The eLabs",
+        "cuando": "A definir",
+        "estado": "pendiente"
+      },
+      {
+        "parte": "Senna",
+        "txt": "Tener a mano cinco casos reales de cupón para la sesión",
+        "resp": "Luis",
+        "cuando": "Miércoles 09/12",
+        "estado": "pendiente"
+      },
+      {
+        "parte": "Senna",
+        "txt": "Confirmar que el listado de órdenes se puede exportar completo en un solo archivo",
+        "resp": "Luis",
+        "cuando": "A definir",
+        "estado": "pendiente"
+      },
+      {
+        "parte": "Senna",
+        "txt": "Crear la casilla de reportes, configurar los reenvíos y programar el reporte de Salesforce",
+        "resp": "Guido",
+        "cuando": "A definir",
+        "estado": "pendiente"
+      },
+      {
+        "parte": "Senna",
+        "txt": "Definir el usuario del robot en Newcon",
+        "resp": "Guido y Luis",
+        "cuando": "A definir",
+        "estado": "pendiente"
+      },
+      {
+        "parte": "Senna",
+        "txt": "Confirmar el sistema operativo del servidor y cambiar la clave de la cuenta compartida",
+        "resp": "Guido",
+        "cuando": "A definir",
+        "estado": "pendiente"
+      },
+      {
+        "parte": "Senna",
+        "txt": "Definir los destinatarios de los avisos de falla",
+        "resp": "Senna",
+        "cuando": "A definir",
+        "estado": "pendiente"
+      },
+      {
+        "parte": "Senna",
+        "txt": "Confirmar cómo se trata a un cliente agrupado que cancela dentro de la cartera activa",
+        "resp": "Senna",
+        "cuando": "A definir",
+        "estado": "pendiente"
+      }
+    ],
+    "pdf": ""
+  },
+  {
+    "id": "minuta-2026-11-26-sesion-conexiones",
+    "fecha": "2026-11-26",
+    "fechaTxt": "26/11/2026",
+    "titulo": "Sesión de conexiones con Newcon y Salesforce",
+    "origen": "Sesión técnica del 26/11",
+    "proxima": "Martes 01/12 · 10:00",
+    "proxima_tema": "Armado del reporte programado de Salesforce",
+    "resumen": "Se definió cómo se descargan los datos cada noche. Newcon se mantiene como fuente, con descarga automática, y Salesforce entrega un reporte programado diario por mail. La descarga corre todos los días de madrugada, con una corrida extra los días de acto, y avisa por mail si falla. Se definió la cartera activa: todo lo que no está rescindido ni cancelado, incluidos los morosos, en tres segmentos (ahorristas, adjudicados y prendarios). Los datos de contacto se actualizan una vez por mes desde Newcon. Las credenciales se guardan cifradas y nunca en código ni en correos.",
+    "items": [
+      {
+        "parte": "Cierre",
+        "txt": "Consultar si Newcon tiene API o tabla exportable",
+        "resp": "The eLabs",
+        "conclusion": "Newcon no tiene API: se mantiene como fuente con descarga automática y Salesforce entrega un reporte programado",
+        "estado": "hecho"
+      },
+      {
+        "parte": "Cierre",
+        "txt": "Definir la cartera activa de arranque",
+        "resp": "Senna",
+        "conclusion": "Todo lo no rescindido ni cancelado, incluidos los morosos, en tres segmentos",
+        "estado": "hecho"
+      },
+      {
+        "parte": "Cierre",
+        "txt": "Definir de dónde salen los datos de contacto",
+        "resp": "Guido",
+        "conclusion": "Newcon, entrando por grupo y orden, con refresco mensual",
+        "estado": "hecho"
+      },
+      {
+        "parte": "Cierre",
+        "txt": "Reunión corta para revisar conexiones y bases",
+        "resp": "Todos",
+        "conclusion": "Realizada en esta sesión",
+        "estado": "hecho"
+      },
+      {
+        "parte": "Cierre",
+        "txt": "Enviar la minuta de la reunión del 19/11",
+        "resp": "The eLabs",
+        "conclusion": "Enviada por correo y cargada en la web",
+        "estado": "hecho"
+      },
+      {
+        "parte": "eLabs",
+        "txt": "Armar con Luis el reporte programado de Salesforce",
+        "resp": "The eLabs y Luis",
+        "cuando": "Martes 01/12, 10:00",
+        "estado": "pendiente"
+      },
+      {
+        "parte": "eLabs",
+        "txt": "Recalcular el porcentaje de débito automático con la cartera activa",
+        "resp": "The eLabs",
+        "cuando": "A definir",
+        "estado": "pendiente"
+      },
+      {
+        "parte": "eLabs",
+        "txt": "Confirmar el formato del cupón por WhatsApp (PDF o link) y su costo",
+        "resp": "The eLabs",
+        "cuando": "A definir",
+        "estado": "pendiente"
+      },
+      {
+        "parte": "eLabs",
+        "txt": "Armar el reporte de clientes en estudio jurídico solicitado por Senna",
+        "resp": "The eLabs",
+        "cuando": "A definir",
+        "estado": "pendiente"
+      },
+      {
+        "parte": "Senna",
+        "txt": "Definir de quién es el usuario del robot en Newcon y Salesforce",
+        "resp": "Guido y Luis",
+        "cuando": "A definir",
+        "estado": "pendiente"
+      },
+      {
+        "parte": "Senna",
+        "txt": "Pasar la dirección de Newcon y el recorrido para extraer los datos de contacto",
+        "resp": "Luis",
+        "cuando": "A definir",
+        "estado": "pendiente"
+      },
+      {
+        "parte": "Senna",
+        "txt": "Excel del sistema anterior con los datos de contacto",
+        "resp": "Luis",
+        "cuando": "A definir",
+        "estado": "pendiente"
+      },
+      {
+        "parte": "Senna",
+        "txt": "Confirmar el sistema operativo del servidor",
+        "resp": "Guido",
+        "cuando": "A definir",
+        "estado": "pendiente"
+      },
+      {
+        "parte": "Senna",
+        "txt": "Definir los destinatarios de los avisos de falla",
+        "resp": "Senna",
+        "cuando": "A definir",
+        "estado": "pendiente"
+      }
+    ],
+    "pdf": ""
+  },
+  {
     "id": "minuta-2026-11-19-validacion-proceso",
     "fecha": "2026-11-19",
     "fechaTxt": "19/11/2026",
