@@ -1,6 +1,7 @@
 # Sitio de seguimiento · Senna Automotores
 
 Sitio estático para `toyotasenna.theelabs.io`. No hay nada que compilar a mano: se sube un archivo y GitHub publica.
+Instrucciones de publicación:
 
 ## Estructura
 
